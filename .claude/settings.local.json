@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:developers.symphonyfintech.in)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
